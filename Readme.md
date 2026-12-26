@@ -43,9 +43,27 @@ technical interviews.
 
 ## 📅 Daily Progress
 
-| Date | Daily Log |
-|---|---|
-| 05-11-2026 | [View](Daily_logs/November-2026/05-11-2026.md) |
+### November 2026
+
+| Date | Topic | Problems Solved | Daily Log |
+|---|---|---|---|
+| 05-11-2026 | Recursion & Backtracking | Generate Binary Strings Without Consecutive 1s | [View](Daily_logs/November-2026/05-11-2026.md) |
+| 06-11-2026 | Recursion & Backtracking | Combination Sum II, Subsets I | [View](Daily_logs/November-2026/06-11-2026.md) |
+| 07-11-2026 | Recursion & Backtracking | Subsets II | [View](Daily_logs/November-2026/07-11-2026.md) |
+
+### December 2026
+
+| Date | Topic | Problems Solved | Daily Log |
+|---|---|---|---|
+| 05-12-2026 | Backtracking | N-Queens | [View](Daily_logs/November-2026/05-12-2026.md) |
+| 14-12-2026 | Bit Manipulation | Check if the i-th Bit is Set or Not, Check if a Number is Odd or Not, Check if a Number is Power of 2 or Not, Count the Number of Set Bits, Set the Rightmost Unset Bit, Swap Two Numbers | [View](Daily_logs/Desember-2026/14-12-2026.md) |
+| 15-12-2026 | Bit Manipulation | Minimum Bit Flips to Convert Number, Single Number - I | [View](Daily_logs/Desember-2026/15-12-2026.md) |
+| 16-12-2026 | Bit Manipulation | Single Number - II, Single Number - III | [View](Daily_logs/Desember-2026/16-12-2026.md) |
+| 17-12-2026 | Bit Manipulation | Divide Two Numbers Without Multiplication and Division, XOR of Numbers in a Given Range | [View](Daily_logs/Desember-2026/17-12-2026.md) |
+| 19-12-2026 | Bit Manipulation & Greedy | Power Set (Bit Manipulation), Assign Cookies, Lemonade Change | [View](Daily_logs/Desember-2026/19-12-2026.md) |
+| 21-12-2026 | Greedy | Jump Game | [View](Daily_logs/Desember-2026/21-12-2026.md) |
+| 22-12-2026 | Greedy | Shortest Job First (SJF) | [View](Daily_logs/Desember-2026/22-12-2026.md) |
+| 26-12-2026 | Greedy | N Meetings in One Room, Job Sequencing Problem | [View](Daily_logs/Desember-2026/26-12-2026.md) |
 
 ---
 
